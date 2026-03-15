@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rutina Calistenia Inicial - 2 días</title>
+
+<style>
+
+:root{
+--bg:#f4f6f8;
+--card:#ffffff;
+--text:#1a1a1a;
+--soft:#eef1f4;
+--line:#e5e8ec;
+--accent:#111;
+}
+
+*{box-sizing:border-box;}
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:var(--bg);
+color:var(--text);
+}
+
+header{
+background:var(--accent);
+color:white;
+text-align:center;
+padding:28px;
+}
+
+header h1{
+margin:0;
+font-size:1.8rem;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+.client{
+background:var(--card);
+border-radius:12px;
+padding:20px;
+box-shadow:0 4px 12px rgba(0,0,0,0.07);
+margin-bottom:25px;
+}
+
+.client-grid{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.client-grid div{
+background:var(--soft);
+padding:12px 16px;
+border-radius:8px;
+flex:1;
+min-width:180px;
+}
+
+.block{
+background:var(--card);
+border-radius:12px;
+padding:20px;
+box-shadow:0 4px 12px rgba(0,0,0,0.07);
+margin-bottom:25px;
+}
+
+.exercise{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+padding:20px 0;
+border-bottom:1px solid var(--line);
+}
+
+.exercise:last-child{
+border-bottom:none;
+}
+
+.media{
+flex:1;
+min-width:260px;
+}
+
+.media img{
+width:100%;
+border-radius:10px;
+display:block;
+}
+
+.info{
+flex:2;
+min-width:280px;
+}
+
+.tags{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+margin:10px 0;
+}
+
+.tags span{
+background:var(--soft);
+padding:6px 10px;
+border-radius:6px;
+font-size:14px;
+}
+
+.notes{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+margin-top:10px;
+}
+
+.note{
+background:#fafafa;
+border:1px solid var(--line);
+padding:12px;
+border-radius:8px;
+font-size:14px;
+}
+
+.note ul{
+margin:0;
+padding-left:18px;
+}
+
+.note strong{
+display:block;
+margin-bottom:8px;
+}
+
+@media(max-width:768px){
+.notes{
+grid-template-columns:1fr;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Programa de entrenamiento</h1>
+</header>
+
+<div class="container">
+
+<div class="client">
+
+<h2>Datos del cliente</h2>
+
+<div class="client-grid">
+
+<div>
+<strong>Nombre</strong><br>
+Cliente
+</div>
+
+<div>
+<strong>Altura</strong><br>
+1,69 m aprox
+</div>
+
+<div>
+<strong>Peso</strong><br>
+Ajustar
+</div>
+
+<div>
+<strong>Objetivo</strong><br>
+Iniciación a la calistenia y mejora de la forma física
+</div>
+
+</div>
+
+</div>
+
+
+<div class="block">
+
+<h2>Día 1 · Torso</h2>
+
+
+<!-- DOMINADA ASISTIDA / JALON -->
+<div class="exercise">
+
+<div class="media">
+<img src="data:image/jpeg;base64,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" alt="Dominada asistida o jalón al pecho">
+</div>
+
+<div class="info">
+
+<h3>Dominada asistida o jalón al pecho</h3>
+
+<div class="tags">
+<span>4 series</span>
+<span>8-10 repeticiones</span>
+<span>75s descanso</span>
+</div>
+
+<p>
+Tira del cuerpo hacia la barra o del agarre hacia la parte alta del pecho manteniendo el tronco estable y controlando la bajada.
+</p>
+
+<div class="notes">
+
+<div class="note">
+<strong>Regresiones</strong>
+<ul>
+<li>Jalón al pecho en máquina</li>
+<li>Dominada con goma</li>
+<li>Dominada negativa</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Claves técnicas</strong>
+<ul>
+<li>Baja los hombros antes de tirar</li>
+<li>Lleva los codos hacia abajo</li>
+<li>Controla la bajada</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Errores comunes</strong>
+<ul>
+<li>Tirar con impulso</li>
+<li>Encoger demasiado los hombros</li>
+<li>Acortar mucho el recorrido</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- FLEXIONES -->
+<div class="exercise">
+
+<div class="media">
+<img src="https://fitcron.com/wp-content/uploads/2021/03/06621301-Push-up-m_Chest-FIX_720.gif" alt="Flexiones">
+</div>
+
+<div class="info">
+
+<h3>Flexiones</h3>
+
+<div class="tags">
+<span>4 series</span>
+<span>8-12 repeticiones</span>
+<span>60-75s descanso</span>
+</div>
+
+<p>
+Empuja el suelo alejándolo del cuerpo manteniendo una línea estable desde hombros hasta cadera.
+</p>
+
+<div class="notes">
+
+<div class="note">
+<strong>Regresiones</strong>
+<ul>
+<li>Flexiones inclinadas en banco</li>
+<li>Flexiones con rodillas</li>
+<li>Flexiones contra pared</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Claves técnicas</strong>
+<ul>
+<li>Abdomen firme</li>
+<li>Cuerpo alineado</li>
+<li>Baja con control hasta una profundidad cómoda</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Errores comunes</strong>
+<ul>
+<li>Arquear la zona lumbar</li>
+<li>Abrir demasiado los codos</li>
+<li>Hacer medio recorrido</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- REMO INVERTIDO -->
+<div class="exercise">
+
+<div class="media">
+<img src="https://i.makeagif.com/media/9-13-2024/5hfXwS.gif" alt="Remo invertido">
+</div>
+
+<div class="info">
+
+<h3>Remo invertido</h3>
+
+<div class="tags">
+<span>3 series</span>
+<span>10-12 repeticiones</span>
+<span>60s descanso</span>
+</div>
+
+<p>
+Tira del pecho hacia la barra o el agarre manteniendo el cuerpo estable y apretando la espalda al final.
+</p>
+
+<div class="notes">
+
+<div class="note">
+<strong>Regresiones</strong>
+<ul>
+<li>Remo invertido con rodillas flexionadas</li>
+<li>Remo en TRX más vertical</li>
+<li>Remo en máquina si no controla aún el gesto</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Claves técnicas</strong>
+<ul>
+<li>Pecho hacia la barra</li>
+<li>Escápulas hacia atrás al final</li>
+<li>Controla la bajada</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Errores comunes</strong>
+<ul>
+<li>Encoger los hombros</li>
+<li>Tirar solo con brazos</li>
+<li>Perder la postura del cuerpo</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- FONDOS EN BANCO -->
+<div class="exercise">
+
+<div class="media">
+<img src="AQUI_GIF_FONDOS_EN_BANCO" alt="Fondos en banco">
+</div>
+
+<div class="info">
+
+<h3>Fondos en banco</h3>
+
+<div class="tags">
+<span>3 series</span>
+<span>10-12 repeticiones</span>
+<span>60s descanso</span>
+</div>
+
+<p>
+Flexiona los codos para bajar el cuerpo de forma controlada y empuja después hasta volver a la posición inicial.
+</p>
+
+<div class="notes">
+
+<div class="note">
+<strong>Regresiones</strong>
+<ul>
+<li>Reducir profundidad</li>
+<li>Pies más cerca del banco</li>
+<li>Flexiones cerradas como alternativa</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Claves técnicas</strong>
+<ul>
+<li>Codos apuntando hacia atrás</li>
+<li>Controla la bajada</li>
+<li>Mantén los hombros estables</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Errores comunes</strong>
+<ul>
+<li>Bajar demasiado y molestar el hombro</li>
+<li>Hacer rebotes abajo</li>
+<li>Ir demasiado rápido</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+
+
+<div class="block">
+
+<h2>Día 2 · Pierna / Sentadilla</h2>
+
+
+<!-- SENTADILLA -->
+<div class="exercise">
+
+<div class="media">
+<img src="https://fitcron.com/wp-content/uploads/2021/03/30921301-High-Knee-Squat-male_Cardio_720.gif" alt="Sentadilla">
+</div>
+
+<div class="info">
+
+<h3>Sentadilla</h3>
+
+<div class="tags">
+<span>4 series</span>
+<span>10-12 repeticiones</span>
+<span>75s descanso</span>
+</div>
+
+<p>
+Baja de forma controlada manteniendo el tronco estable y empuja el suelo para volver a subir.
+</p>
+
+<div class="notes">
+
+<div class="note">
+<strong>Regresiones</strong>
+<ul>
+<li>Sentadilla a caja o banco</li>
+<li>Sentadilla con apoyo</li>
+<li>Goblet squat ligera si la técnica mejora con carga frontal</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Claves técnicas</strong>
+<ul>
+<li>Pecho abierto</li>
+<li>Rodillas siguiendo la línea de los pies</li>
+<li>Apoya bien todo el pie</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Errores comunes</strong>
+<ul>
+<li>Levantar los talones</li>
+<li>Meter las rodillas hacia dentro</li>
+<li>Perder control en la bajada</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- PUENTE DE GLUTEO -->
+<div class="exercise">
+
+<div class="media">
+<img src="data:image/jpeg;base64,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" alt="Puente de glúteo">
+</div>
+
+<div class="info">
+
+<h3>Puente de glúteo</h3>
+
+<div class="tags">
+<span>4 series</span>
+<span>12-15 repeticiones</span>
+<span>60s descanso</span>
+</div>
+
+<p>
+Eleva la cadera empujando con los talones y aprieta fuerte el glúteo en la parte alta del movimiento.
+</p>
+
+<div class="notes">
+
+<div class="note">
+<strong>Regresiones</strong>
+<ul>
+<li>Puente bilateral básico</li>
+<li>Puente con pausa arriba</li>
+<li>Menor recorrido si aún no controla la pelvis</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Claves técnicas</strong>
+<ul>
+<li>Empuja con los talones</li>
+<li>Aprieta glúteos arriba</li>
+<li>Controla la bajada</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Errores comunes</strong>
+<ul>
+<li>Arquear la zona lumbar</li>
+<li>Subir con impulso</li>
+<li>No completar el recorrido</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- STEP UP -->
+<div class="exercise">
+
+<div class="media">
+<img src="data:image/jpeg;base64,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" alt="Step-up">
+</div>
+
+<div class="info">
+
+<h3>Step-up</h3>
+
+<div class="tags">
+<span>3 series</span>
+<span>10-12 repeticiones por pierna</span>
+<span>60s descanso</span>
+</div>
+
+<p>
+Sube al cajón o banco empujando principalmente con la pierna que está apoyada arriba y baja con control.
+</p>
+
+<div class="notes">
+
+<div class="note">
+<strong>Regresiones</strong>
+<ul>
+<li>Step-up con cajón más bajo</li>
+<li>Step-up con apoyo de mano</li>
+<li>Subida controlada sin carga</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Claves técnicas</strong>
+<ul>
+<li>Apoya todo el pie arriba</li>
+<li>Empuja con la pierna que sube</li>
+<li>Controla bien la bajada</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Errores comunes</strong>
+<ul>
+<li>Impulsarse demasiado con la pierna de abajo</li>
+<li>Perder equilibrio</li>
+<li>Usar un cajón demasiado alto</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- PLANCHA -->
+<div class="exercise">
+
+<div class="media">
+<img src="https://fitcron.com/wp-content/uploads/2021/04/04631301-Front-Plank_waist-FIX_720.gif" alt="Plancha">
+</div>
+
+<div class="info">
+
+<h3>Plancha</h3>
+
+<div class="tags">
+<span>3 series</span>
+<span>20-30 segundos</span>
+<span>45s descanso</span>
+</div>
+
+<p>
+Mantén el cuerpo alineado y firme durante todo el tiempo, evitando que la cadera suba o se hunda.
+</p>
+
+<div class="notes">
+
+<div class="note">
+<strong>Regresiones</strong>
+<ul>
+<li>Plancha con rodillas apoyadas</li>
+<li>Plancha en banco</li>
+<li>Plancha más corta en tiempo</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Claves técnicas</strong>
+<ul>
+<li>Abdomen firme</li>
+<li>Glúteos activos</li>
+<li>Pelvis neutra</li>
+</ul>
+</div>
+
+<div class="note">
+<strong>Errores comunes</strong>
+<ul>
+<li>Hundir la zona lumbar</li>
+<li>Elevar demasiado la cadera</li>
+<li>Perder tensión antes de tiempo</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
